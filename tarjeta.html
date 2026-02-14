@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para usted, con respeto 🌷</title>
+
+<style>
+body{
+    margin:0;
+    padding:60px 20px;
+    background: linear-gradient(135deg,#f8e1e7,#eec9d2);
+    display:flex;
+    justify-content:center;
+    font-family: 'Georgia', serif;
+    overflow-x:hidden;
+}
+
+/* CARTA */
+.card{
+    background:white;
+    max-width:750px;
+    padding:60px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.15);
+    animation: aparecer 1.5s ease;
+    position:relative;
+    z-index:2;
+}
+
+h1{
+    text-align:center;
+    color:#b03060;
+    margin-bottom:40px;
+    font-weight:normal;
+}
+
+p{
+    font-size:18px;
+    line-height:1.9;
+    color:#444;
+    margin-bottom:22px;
+}
+
+.firma{
+    margin-top:50px;
+    text-align:right;
+    font-style:italic;
+    font-size:20px;
+    color:#b03060;
+}
+
+/* ANIMACIÓN ENTRADA */
+@keyframes aparecer{
+    from{opacity:0; transform: translateY(30px);}
+    to{opacity:1; transform: translateY(0);}
+}
+
+/* FLORES */
+.flower{
+    position:fixed;
+    top:-50px;
+    font-size:20px;
+    animation: caer linear infinite;
+    opacity:0.8;
+    z-index:1;
+}
+
+@keyframes caer{
+    to{
+        transform: translateY(110vh);
+    }
+}
+
+/* Responsive */
+@media(max-width:600px){
+    .card{
+        padding:35px;
+    }
+    p{
+        font-size:16px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Para usted, con respeto 🌷</h1>
+
+<p>
+Sé que el cariño no nace de un día para otro,
+que la confianza se construye paso a paso.
+Por eso no vengo a imponer un lugar,
+sino a ganármelo con hechos y abrazos.
+</p>
+
+<p>
+Usted es raíz fuerte en la vida de quien amo,
+la mujer que enseñó valores, carácter y cuidado.
+Y por eso la miro con respeto profundo,
+porque su esfuerzo es algo sagrado.
+</p>
+
+<p>
+No pretendo ocupar espacios,
+ni cambiar historias ya escritas.
+Solo quiero que con el tiempo
+me permita ser parte, poquito a poquito.
+</p>
+
+<p>
+Prometo cuidar lo que usted más quiere,
+respetar sus consejos y aprender también.
+Porque más que buscar aceptación inmediata,
+quiero construir confianza, paso a paso, bien.
+</p>
+
+<p>
+Ojalá un día pueda verme
+no como alguien que llegó de repente,
+sino como alguien que vino con amor sincero
+y con intención limpia en el corazón presente.
+</p>
+
+<div class="firma">
+Con cariño,<br>
+Matias el Pacheco.
+</div>
+
+</div>
+
+<script>
+/* Generar flores dinámicas */
+for(let i=0;i<25;i++){
+    let flower=document.createElement("div");
+    flower.className="flower";
+    flower.innerHTML="🌸";
+    flower.style.left=Math.random()*100+"vw";
+    flower.style.animationDuration=(6+Math.random()*6)+"s";
+    flower.style.fontSize=(15+Math.random()*15)+"px";
+    document.body.appendChild(flower);
+}
+</script>
+
+</body>
+</html>
